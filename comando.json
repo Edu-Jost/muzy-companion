@@ -1,7 +1,7 @@
 {
-  "id": "726014b8f5614da58ba2dcaf7f89fb98",
-  "exp": 1798489115,
-  "cmd": "tirar_foto",
+  "id": "26fc0acaa8624e19976f8fbe1688dc42",
+  "exp": 1798490447,
+  "cmd": "ler_tela",
   "arg": "",
-  "sig": "df1a05016b6856f0c9a8934ea68774fd490116b7eccec5f2a4d0b93eb05ac858"
+  "sig": "97263379c42c59f201963b03121101270b62d16cfa5e79d5a7df19e07457d689"
 }
